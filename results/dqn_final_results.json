@@ -1,0 +1,6 @@
+{
+  "algorithm": "DQN",
+  "mean_reward": 37.439589232206345,
+  "std_reward": 1.2107136067766042,
+  "n_episodes": 100
+}

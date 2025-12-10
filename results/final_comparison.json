@@ -1,0 +1,16 @@
+{
+  "dqn": {
+    "algorithm": "DQN",
+    "mean_reward": 37.439589232206345,
+    "std_reward": 1.2107136067766042,
+    "n_episodes": 100
+  },
+  "ppo": {
+    "algorithm": "PPO",
+    "mean_reward": 32.73481905698776,
+    "std_reward": 57.40141147068765,
+    "n_episodes": 100
+  },
+  "winner": "DQN",
+  "difference": 4.704770175218584
+}

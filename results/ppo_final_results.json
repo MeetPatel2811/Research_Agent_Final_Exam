@@ -1,0 +1,6 @@
+{
+  "algorithm": "PPO",
+  "mean_reward": 32.73481905698776,
+  "std_reward": 57.40141147068765,
+  "n_episodes": 100
+}

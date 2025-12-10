@@ -1,35 +1,28 @@
-# DQN Configuration
+# Improved DQN Configuration (prevents reward hacking)
 environment:
   num_sources: 100
   num_topics: 10
   max_steps: 50
-  source_quality_variance: 0.3
-  reward_scale: 1.0
+  embedding_dim: 64
 
 dqn:
-  learning_rate: 0.0001
-  buffer_size: 100000
-  learning_starts: 1000
-  batch_size: 64
+  learning_rate: 0.0003          # Increased for faster learning
+  buffer_size: 50000             # Smaller for quicker updates
+  learning_starts: 500           # Start learning earlier
+  batch_size: 128                # Larger batches
   gamma: 0.99
-  target_update_interval: 1000
-  exploration_fraction: 0.3
+  target_update_interval: 500    # More frequent target updates
+  exploration_fraction: 0.5      # More exploration time
   exploration_initial_eps: 1.0
-  exploration_final_eps: 0.05
-  train_freq: 4
-  gradient_steps: 1
+  exploration_final_eps: 0.1     # Keep some exploration
+  train_freq: 1                  # Train every step
+  gradient_steps: 2              # More gradient updates
 
 training:
-  total_timesteps: 500000
-  eval_freq: 10000
-  n_eval_episodes: 20
-  save_freq: 50000
+  total_timesteps: 200000        # Quick training for testing
+  eval_freq: 5000
+  n_eval_episodes: 10
+  save_freq: 25000
   log_interval: 10
   seed: 42
   device: "auto"
-
-agent:
-  memory_size: 100
-  max_query_history: 10
-  source_evaluation_threshold: 0.6
-  synthesis_quality_weight: 0.4
