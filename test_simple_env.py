@@ -92,38 +92,38 @@ def test_model(model_path, algorithm, n_episodes=10):
     checks_passed = 0
     
     if avg_quality > 0.3:
-        print("✅ Synthesis quality > 0.3")
+        print("Synthesis quality > 0.3")
         checks_passed += 1
     else:
-        print(f"❌ Synthesis quality too low ({avg_quality:.3f})")
+        print(f" Synthesis quality too low ({avg_quality:.3f})")
     
     if avg_sources >= 3:
-        print("✅ Visiting multiple sources")
+        print(" Visiting multiple sources")
         checks_passed += 1
     else:
-        print(f"❌ Not enough sources ({avg_sources:.1f})")
+        print(f" Not enough sources ({avg_sources:.1f})")
     
     if avg_reward > 0:
-        print("✅ Positive mean reward")
+        print(" Positive mean reward")
         checks_passed += 1
     else:
-        print(f"❌ Negative mean reward ({avg_reward:.2f})")
+        print(f" Negative mean reward ({avg_reward:.2f})")
     
     synthesize_pct = (action_counts.get("synthesize", 0) / total) * 100
     if 5 <= synthesize_pct <= 40:
-        print("✅ Reasonable synthesis frequency")
+        print(" Reasonable synthesis frequency")
         checks_passed += 1
     else:
-        print(f"❌ Synthesis frequency off ({synthesize_pct:.1f}%)")
+        print(f" Synthesis frequency off ({synthesize_pct:.1f}%)")
     
     print(f"\n{'='*70}")
     print(f"RESULT: {checks_passed}/4 checks passed")
     print("="*70)
     
     if checks_passed >= 3:
-        print("✅ MODEL LEARNED SUCCESSFULLY!")
+        print("MODEL LEARNED SUCCESSFULLY!")
     else:
-        print("❌ Model needs more training")
+        print(" Model needs more training")
     
     print("="*70)
 

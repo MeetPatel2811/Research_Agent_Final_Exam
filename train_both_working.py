@@ -81,7 +81,7 @@ dqn_model.learn(
 dqn_time = time.time() - dqn_start
 dqn_model.save("checkpoints/dqn_simple_final")
 
-print(f"\n✅ DQN Complete! Time: {dqn_time/60:.1f} minutes")
+print(f"\n DQN Complete! Time: {dqn_time/60:.1f} minutes")
 
 # ============================================================================
 # TRAIN PPO
@@ -142,7 +142,7 @@ ppo_model.learn(
 ppo_time = time.time() - ppo_start
 ppo_model.save("checkpoints/ppo_simple_final")
 
-print(f"\n✅ PPO Complete! Time: {ppo_time/60:.1f} minutes")
+print(f"\nPPO Complete! Time: {ppo_time/60:.1f} minutes")
 
 # ============================================================================
 # SUMMARY
@@ -151,7 +151,7 @@ print(f"\n✅ PPO Complete! Time: {ppo_time/60:.1f} minutes")
 total_time = (dqn_time + ppo_time) / 60
 
 print("\n" + "="*80)
-print("🎉 BOTH MODELS TRAINED SUCCESSFULLY!")
+print(" BOTH MODELS TRAINED SUCCESSFULLY!")
 print("="*80)
 print(f"\nDQN Training: {dqn_time/60:.1f} minutes")
 print(f"PPO Training: {ppo_time/60:.1f} minutes")
@@ -163,7 +163,7 @@ print("   DQN Final: checkpoints/dqn_simple_final.zip")
 print("   PPO Best: checkpoints/ppo_simple_best/best_model.zip")
 print("   PPO Final: checkpoints/ppo_simple_final.zip")
 
-print("\n🔍 Next Steps:")
+print("\n Next Steps:")
 print("\n1. Diagnose DQN:")
 print("   python test_simple_env.py --model checkpoints/dqn_simple_best/best_model.zip --algorithm dqn")
 

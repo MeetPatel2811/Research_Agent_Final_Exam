@@ -1,0 +1,19 @@
+
+% Results Table - Copy into your LaTeX report
+\begin{table}[h]
+\centering
+\caption{Algorithm Performance Comparison}
+\label{tab:results}
+\begin{tabular}{lccc}
+\hline
+\textbf{Metric} & \textbf{DQN} & \textbf{PPO} & \textbf{Winner} \\
+\hline
+Mean Reward & $16.52 \pm 13.51$ & $52.75 \pm 11.98$ & PPO \\
+Synthesis Quality & $0.562$ & $0.776$ & PPO \\
+Sources Visited & $5.2$ & $10.2$ & PPO \\
+Convergence & 150k steps & 100k steps & PPO \\
+Training Time & ~25 min & ~25 min & Tie \\
+Validation & 3/4 passed & 3/4 passed & Tie \\
+\hline
+\end{tabular}
+\end{table}

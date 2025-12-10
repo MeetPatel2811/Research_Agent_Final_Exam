@@ -82,7 +82,7 @@ ax.axvline(x=0, color='red', linestyle='--', linewidth=1, alpha=0.5)
 
 plt.tight_layout()
 plt.savefig('results/simple_env_comparison.png', dpi=300, bbox_inches='tight')
-print("✅ Saved to results/simple_env_comparison.png")
+print(" Saved to results/simple_env_comparison.png")
 plt.show()
 
 # Print summary
@@ -93,11 +93,11 @@ print(f"\nDQN: {dqn['mean_reward']:.2f} ± {dqn['std_reward']:.2f}")
 print(f"PPO: {ppo['mean_reward']:.2f} ± {ppo['std_reward']:.2f}")
 
 if dqn['mean_reward'] > 0 and ppo['mean_reward'] > 0:
-    print("\n🎉 BOTH ALGORITHMS ACHIEVED POSITIVE REWARDS!")
+    print("\n BOTH ALGORITHMS ACHIEVED POSITIVE REWARDS!")
     winner = "PPO" if ppo['mean_reward'] > dqn['mean_reward'] else "DQN"
     diff = abs(ppo['mean_reward'] - dqn['mean_reward'])
     print(f"Winner: {winner} (by {diff:.2f} points)")
 else:
-    print("\n⚠️ Check if both models trained successfully")
+    print("\n Check if both models trained successfully")
 
 print("="*70)

@@ -114,7 +114,7 @@ def main():
         
         print("Model loaded successfully")
     except Exception as e:
-        print(f"❌ Failed to load model: {e}")
+        print(f" Failed to load model: {e}")
         sys.exit(1)
     
     # Run evaluation
@@ -153,19 +153,19 @@ def main():
     print("=" * 80)
     
     if results['mean_reward'] > 0:
-        print("✅ Positive mean reward")
+        print(" Positive mean reward")
     else:
-        print("❌ Negative mean reward")
+        print(" Negative mean reward")
     
     if results['mean_synthesis_quality'] > 0.3:
-        print("✅ Good synthesis quality")
+        print(" Good synthesis quality")
     else:
-        print("❌ Low synthesis quality")
+        print(" Low synthesis quality")
     
     if results['mean_sources_visited'] > 3:
-        print("✅ Visiting multiple sources")
+        print(" Visiting multiple sources")
     else:
-        print("❌ Not enough exploration")
+        print(" Not enough exploration")
     
     print("=" * 80)
     
@@ -177,7 +177,7 @@ def main():
         with open(save_path, 'w') as f:
             json.dump(results, f, indent=2)
         
-        print(f"\n✅ Results saved to: {args.save_results}")
+        print(f"\n Results saved to: {args.save_results}")
     
     print("=" * 80)
 

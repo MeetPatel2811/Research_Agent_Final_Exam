@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "student": "Meet Patel",
+    "course": "INFO 7375",
+    "date": "2025-12-10",
+    "github": "https://github.com/MeetPatel2811/Research_Agent_Final_Exam"
+  },
+  "dqn_results": {
+    "mean_reward": 16.52,
+    "std_reward": 13.51,
+    "synthesis_quality": 0.562,
+    "sources_visited": 5.2,
+    "convergence_steps": 150000,
+    "training_time_min": 25,
+    "validation_passed": "3/4"
+  },
+  "ppo_results": {
+    "mean_reward": 52.75,
+    "std_reward": 11.98,
+    "synthesis_quality": 0.776,
+    "sources_visited": 10.2,
+    "convergence_steps": 100000,
+    "training_time_min": 25,
+    "validation_passed": "3/4"
+  },
+  "comparison": {
+    "winner": "PPO",
+    "reward_difference": 36.22,
+    "convergence_speedup": "33% faster (PPO)",
+    "stability": "PPO more stable"
+  }
+}

@@ -76,5 +76,5 @@ ax.grid(True, alpha=0.3, axis='y')
 
 plt.tight_layout()
 plt.savefig('results/comparison_plot.png', dpi=300, bbox_inches='tight')
-print("✅ Saved to results/comparison_plot.png")
+print(" Saved to results/comparison_plot.png")
 plt.show()

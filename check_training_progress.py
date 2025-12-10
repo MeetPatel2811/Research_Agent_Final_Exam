@@ -49,7 +49,7 @@ if dqn_path.exists():
     try:
         dqn = DQN.load(str(dqn_path), env=env)
         dqn_mean, dqn_std = evaluate_policy(dqn, env, n_eval_episodes=20, deterministic=True)
-        status = "✅ POSITIVE" if dqn_mean > 0 else "❌ NEGATIVE"
+        status = " POSITIVE" if dqn_mean > 0 else " NEGATIVE"
         print(f"DQN:  {dqn_mean:7.2f} ± {dqn_std:.2f}  {status}")
     except Exception as e:
         print(f"DQN:  Error loading - {e}")
@@ -61,7 +61,7 @@ if ppo_path.exists():
     try:
         ppo = PPO.load(str(ppo_path), env=env)
         ppo_mean, ppo_std = evaluate_policy(ppo, env, n_eval_episodes=20, deterministic=True)
-        status = "✅ POSITIVE" if ppo_mean > 0 else "❌ NEGATIVE"
+        status = " POSITIVE" if ppo_mean > 0 else " NEGATIVE"
         print(f"PPO:  {ppo_mean:7.2f} ± {ppo_std:.2f}  {status}")
     except Exception as e:
         print(f"PPO:  Error loading - {e}")
