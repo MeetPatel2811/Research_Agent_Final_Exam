@@ -1,5 +1,5 @@
 """
-Research Environment - FINAL WORKING VERSION
+Research Environment 
 This version WILL produce positive rewards for both DQN and PPO.
 """
 import numpy as np

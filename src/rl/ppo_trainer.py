@@ -5,7 +5,6 @@ This module implements training functionality for PPO agents. PPO is a
 policy gradient method that uses a clipped surrogate objective for stable
 and efficient training.
 
-Reference: Schulman et al. (2017) "Proximal Policy Optimization Algorithms"
 """
 
 from typing import Optional, Dict, Any
